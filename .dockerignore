@@ -1,0 +1,10 @@
+# .dockerignore — tells Docker what to exclude when building the image
+# Similar to .gitignore but for Docker build context
+
+node_modules        # Already installed inside container via npm install
+npm-debug.log       # Debug logs — not needed in production image
+.git                # Git history — irrelevant inside container
+.gitignore          # Git config — not needed
+*.md                # Documentation files — optional to exclude
+screenshots/        # Screenshots folder — not part of the app
+.env                # Never include secrets in Docker images
