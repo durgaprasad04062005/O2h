@@ -1,7 +1,5 @@
-# .gitignore — files and folders Git should NOT track
-
-node_modules/       # npm packages — installed via npm install, not committed
-.env                # Environment variables — may contain secrets
-*.log               # Log files
-.DS_Store           # macOS metadata files
-dist/               # Build output
+node_modules/
+.env
+*.log
+.DS_Store
+dist/
